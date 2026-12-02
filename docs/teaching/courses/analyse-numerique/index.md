@@ -25,6 +25,7 @@ track: maths
   <div class="nav-links">
     <a href="#presentation" class="nav-link active">{% include ph.html name="clipboard-text" %} Présentation</a>
     <a href="#objectifs" class="nav-link">{% include ph.html name="target" %} Objectifs</a>
+    <a href="#projet" class="nav-link">{% include ph.html name="flask" %} Projet</a>
     <a href="#planning" class="nav-link">{% include ph.html name="calendar-blank" %} Planning</a>
     <a href="#evaluation" class="nav-link">{% include ph.html name="chart-bar" %} Évaluation</a>
     <a href="#ressources" class="nav-link">{% include ph.html name="books" %} Ressources</a>
@@ -121,6 +122,72 @@ track: maths
       <p>Appliquer l'optimisation à des problèmes réels d'ingénierie et d'industrie.</p>
     </div>
   </div>
+</section>
+
+<section id="projet" class="section-card">
+  <div class="section-header">
+    <div class="section-icon">{% include ph.html name="flask" %}</div>
+    <h2 class="section-title">TP-projet : audit d'un atelier de sauce blanche</h2>
+  </div>
+
+  <p class="lead">
+    La direction du groupe CPrêtCBon constate une dégradation de la rentabilité de son atelier de produits à base de sauce blanche (crêpes au fromage, croque-monsieur, galettes courgettes, fromage de chèvre et pesto). À partir de la note d'audit du cabinet JeSaisTout, vous menez les études et les essais nécessaires pour répondre à ses remarques : améliorer la rentabilité de la production et mettre en œuvre les points d'amélioration proposés.
+  </p>
+
+  <div class="info-box">
+    <h4>{% include ph.html name="clipboard-text" %} Informations pratiques</h4>
+    <p><strong>Public :</strong> département Génie Biologique et Alimentaire, Polytech Lille<br>
+    <strong>Durée :</strong> 2 séances de 4 h<br>
+    <strong>Outil :</strong> simulateur d'essais sous tableur<br>
+    <strong>À remettre :</strong> une note de synthèse de 2 pages maximum, avec ses annexes<br>
+    <strong>Valeurs de votre groupe :</strong> la quantité de fibres <em>x</em>, le coefficient <em>y</em> et la graine du simulateur sont donnés par l'enseignant</p>
+  </div>
+
+  <h3>{% include ph.html name="target" %} Les points à étudier</h3>
+
+  <div class="objectives-grid">
+    <div class="objective-card">
+      <h4>{% include ph.html name="factory" %} Rentabilité de la production</h4>
+      <p>Trois produits, des capacités d'atelier, des limites commerciales et un effort marketing pour augmenter les ventes.</p>
+    </div>
+    <div class="objective-card">
+      <h4>{% include ph.html name="flask" %} Recette de la sauce blanche</h4>
+      <p>Porter les fibres alimentaires à <em>x</em> g pour 100 g en s'appuyant sur la sauce concurrente, sans toucher à la proportion de fécule.</p>
+    </div>
+    <div class="objective-card">
+      <h4>{% include ph.html name="thermometer" %} Viscosité à 45 °C</h4>
+      <p>Trouver les conditions de cuisson (température, durée) pour atteindre la cible de 25·10⁵ Pa·s.</p>
+    </div>
+    <div class="objective-card">
+      <h4>{% include ph.html name="scales" %} Surdosage dans les crêpes</h4>
+      <p>Supprimer le surdosage de sauce constaté sur un échantillon de 40 crêpes, en réglant la doseuse.</p>
+    </div>
+  </div>
+
+  <h3>{% include ph.html name="list-checks" %} Démarche attendue</h3>
+
+  <ol>
+    <li><strong>Dépendances et planning :</strong> déterminer comment les résultats d'une étude influencent les autres, puis planifier les études en conséquence.</li>
+    <li><strong>Formalisation :</strong> pour chaque étude, une fiche d'analyse (objectif, variables, données et contraintes, type de problème — équation, système ou optimisation —, outil du cours retenu, dépendances, essais prévus et coût).</li>
+    <li><strong>Essais :</strong> les réaliser sur le simulateur et les consigner dans le registre.</li>
+    <li><strong>Note de synthèse :</strong> démarche suivie, essais réalisés avec leur coût, résultats obtenus et actions envisagées.</li>
+  </ol>
+
+  <div class="info-box">
+    <h4>{% include ph.html name="sliders" %} Les essais payants du simulateur</h4>
+    <ul>
+      <li><strong>Essai de cuisson (100 €) :</strong> vous saisissez la température et la durée de cuisson ; vous obtenez la viscosité de la sauce.</li>
+      <li><strong>Réglage de la doseuse (50 €) :</strong> vous saisissez la pression ; vous obtenez le poids de sauce de 10 échantillons.</li>
+      <li>L'essai de dosage utilise la viscosité du <strong>dernier essai de cuisson</strong>.</li>
+      <li>Chaque essai est facturé, et les mesures varient naturellement d'un essai à l'autre.</li>
+    </ul>
+  </div>
+
+  <p>
+    <a href="https://nextcloud.univ-lille.fr/index.php/s/w7xYXzwrbnEccHP" target="_blank" rel="noopener noreferrer">{% include ph.html name="file-pdf" %} Sujet complet et documents du projet</a><br>
+    <a href="#ressources">{% include ph.html name="chart-bar" %} Simulateur (Excel ou LibreOffice)</a><br>
+    <a href="{{ '/teaching/courses/analyse-numerique/solveur-libreoffice/' | relative_url }}">{% include ph.html name="wrench" %} Tutoriel : ajouter un solveur à LibreOffice</a>
+  </p>
 </section>
 
 <section id="planning" class="section-card">
