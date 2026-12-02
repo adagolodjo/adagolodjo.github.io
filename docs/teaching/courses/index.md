@@ -107,7 +107,7 @@ page_kind: courses-index
           {% include ph.html name="file-text" %} Syllabus
         </a>
       {% endif %}
-      <a href="/teaching/courses/{{ course.code | downcase }}/" class="btn btn-primary">
+      <a href="{% if course.page %}{{ course.page }}{% else %}/teaching/courses/{{ course.code | downcase }}/{% endif %}" class="btn btn-primary">
         {% include ph.html name="link" %} Page du cours
       </a>
       {% if course.materials %}
@@ -211,7 +211,7 @@ page_kind: courses-index
           {% include ph.html name="file-text" %} Syllabus
         </a>
       {% endif %}
-      <a href="/teaching/courses/{{ course.code | downcase }}/" class="btn btn-primary">
+      <a href="{% if course.page %}{{ course.page }}{% else %}/teaching/courses/{{ course.code | downcase }}/{% endif %}" class="btn btn-primary">
         {% include ph.html name="link" %} Page du cours
       </a>
     </div>

@@ -19,13 +19,13 @@
 
 - code: ROBOTIQUE-MEDICALE
   title: "Robotique médicale"
-  semester: "Fall 2024"
-  description: "Advanced modeling techniques for real-time medical simulation systems"
+  semester: "2026-2027"
+  description: "Design and control of medical robots: soft, continuum and bio-inspired robots, SOFA simulation, 3D printing and a team project on the Emio platform"
   syllabus: "/teaching/courses/modeling-medical-sim/"
+  page: "/teaching/courses/modeling-medical-sim/"   # code ≠ folder name
   level: "Graduate"
-  evaluation: "Exposé, Note de Classe"
-  start_date: "1 octobre 2024"
-  resources: "https://www.notion.so/Simulation-M-dicale-1944d150dfba80f0a850cd2be969c1ff"
+  evaluation: "Projet en équipe : prototype, simulation SOFA, rapport, soutenance"
+  start_date: "27 novembre 2026"
 
 - code: DU-822150
   title: "Initiation à la recherche"

@@ -45,7 +45,7 @@ track: maths
   <div class="info-box">
     <h4>{% include ph.html name="chart-bar" %} Informations générales</h4>
     <p><strong>Durée :</strong> 16h de travaux pratiques<br>
-    <strong>Volume de travail personnel estimé :</strong> 25-30 heures<br>
+    <strong>Volume de travail personnel estimé :</strong> 4-8 heures<br>
     <strong>Langue d'enseignement :</strong> Français<br>
     <strong>Évaluation :</strong> Note de Classe, Note de rapport</p>
   </div>
@@ -64,7 +64,7 @@ track: maths
     <div class="prerequisite-icon">{% include ph.html name="desktop" %}</div>
     <div>
       <strong>Programmation scientifique</strong>
-      <p style="margin: 0; color: #666; font-size: 0.95rem;">Python ou MATLAB, manipulation de matrices, visualisation</p>
+      <p style="margin: 0; color: #666; font-size: 0.95rem;">Excel/Libre Office, MATLAB, manipulation de matrices, visualisation</p>
     </div>
   </div>
 
@@ -185,6 +185,21 @@ track: maths
     <h2 class="section-title">Ressources et bibliographie</h2>
   </div>
   <div class="resources-grid">
+    <div class="resource-card">
+      <div class="resource-icon">{% include ph.html name="folder" %}</div>
+      <h4>Projet et TP</h4>
+      <ul>
+        <li><a href="https://nextcloud.univ-lille.fr/index.php/s/w7xYXzwrbnEccHP" target="_blank" rel="noopener noreferrer">{% include ph.html name="link" %} Documents du projet et des TP</a></li>
+      </ul>
+    </div>
+    <div class="resource-card">
+      <div class="resource-icon">{% include ph.html name="chart-bar" %}</div>
+      <h4>Simulateur</h4>
+      <ul>
+        <li><a href="https://nextcloud.univ-lille.fr/index.php/s/fyMq9X5c6dRPZMM" target="_blank" rel="noopener noreferrer">{% include ph.html name="link" %} Version Excel</a></li>
+        <li><a href="https://nextcloud.univ-lille.fr/index.php/s/boNbTPeH5GBQGYP" target="_blank" rel="noopener noreferrer">{% include ph.html name="link" %} Version LibreOffice</a></li>
+      </ul>
+    </div>
     <div class="resource-card">
       <div class="resource-icon">{% include ph.html name="book-open" %}</div>
       <h4>Ouvrages de référence</h4>
