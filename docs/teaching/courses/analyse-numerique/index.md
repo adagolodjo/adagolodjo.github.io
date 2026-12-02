@@ -184,9 +184,10 @@ track: maths
   </div>
 
   <p>
-    <a href="https://nextcloud.univ-lille.fr/index.php/s/w7xYXzwrbnEccHP" target="_blank" rel="noopener noreferrer">{% include ph.html name="file-pdf" %} Sujet complet et documents du projet</a><br>
+    <a href="    https://nextcloud.univ-lille.fr/index.php/s/FgANMpjp6zazjmf" target="_blank" rel="noopener noreferrer">{% include ph.html name="file-pdf" %} Sujet complet et documents du projet</a><br>
     <a href="https://nextcloud.univ-lille.fr/index.php/s/p9dwmqycoFy2PpT" target="_blank" rel="noopener noreferrer">{% include ph.html name="file-pdf" %} Version allégée (« lite ») du TP</a><br>
     <a href="#ressources">{% include ph.html name="chart-bar" %} Simulateur (Excel ou LibreOffice)</a><br>
+    <a href="{{ '/teaching/courses/analyse-numerique/solveur-libreoffice/' | relative_url }}">{% include ph.html name="wrench" %} Tutoriel : ajouter un solveur à LibreOffice</a>
     <a href="{{ '/teaching/courses/analyse-numerique/solveur-libreoffice/' | relative_url }}">{% include ph.html name="wrench" %} Tutoriel : ajouter un solveur à LibreOffice</a>
   </p>
 </section>
