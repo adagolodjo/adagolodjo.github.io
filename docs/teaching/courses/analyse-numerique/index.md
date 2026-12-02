@@ -184,6 +184,10 @@ track: maths
     <div class="section-icon">{% include ph.html name="books" %}</div>
     <h2 class="section-title">Ressources et bibliographie</h2>
   </div>
+  <div class="info-box">
+    <h4>{% include ph.html name="wrench" %} Tutoriel : ajouter un solveur à LibreOffice</h4>
+    <p>Activer le solveur non linéaire (DEPS, SCO) dans LibreOffice Calc et le tester sur un exemple guidé. <a href="{{ '/teaching/courses/analyse-numerique/solveur-libreoffice/' | relative_url }}">Ouvrir le tutoriel</a></p>
+  </div>
   <div class="resources-grid">
     <div class="resource-card">
       <div class="resource-icon">{% include ph.html name="folder" %}</div>
