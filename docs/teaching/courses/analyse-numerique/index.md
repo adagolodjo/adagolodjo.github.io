@@ -195,33 +195,36 @@ track: maths
     <div class="section-icon">{% include ph.html name="calendar-blank" %}</div>
     <h2 class="section-title">Planning des travaux pratiques</h2>
   </div>
+
+  <p class="lead">Le TP-projet se déroule sur <strong>2 séances de 4 h</strong>. L'ordre des études n'est pas imposé : c'est à votre groupe de le déterminer à partir de leurs dépendances.</p>
+
   <div class="timeline">
     <div class="timeline-item">
-      <div class="timeline-week">TP 1-2</div>
+      <div class="timeline-week">Avant la séance 1</div>
       <div class="timeline-content">
-        <h4>Fondements de l'optimisation</h4>
-        <div class="timeline-details">Introduction aux problèmes d'optimisation, formulation mathématique, contraintes.</div>
+        <h4>Préparation</h4>
+        <div class="timeline-details">Lire le sujet, repérer les dépendances entre les études et établir votre planning. Commencer les fiches d'analyse et vérifier que le simulateur et le solveur fonctionnent sur votre ordinateur.</div>
       </div>
     </div>
     <div class="timeline-item">
-      <div class="timeline-week">TP 3-4</div>
+      <div class="timeline-week">Séance 1 (4 h)</div>
       <div class="timeline-content">
-        <h4>Optimisation linéaire</h4>
-        <div class="timeline-details">Méthode du simplexe, problèmes de transport, applications industrielles.</div>
+        <h4>Formalisation et premières études</h4>
+        <div class="timeline-details">Formaliser chaque problème (équation, système ou optimisation) et choisir les outils du cours. Mener les premières études de votre planning ; consigner chaque essai et son coût dans le registre.</div>
       </div>
     </div>
     <div class="timeline-item">
-      <div class="timeline-week">TP 5-6</div>
+      <div class="timeline-week">Séance 2 (4 h)</div>
       <div class="timeline-content">
-        <h4>Méthodes du gradient</h4>
-        <div class="timeline-details">Gradient descent, méthode de Newton, optimisation non-linéaire.</div>
+        <h4>Fin des études et synthèse</h4>
+        <div class="timeline-details">Terminer les études, vérifier les résultats (contraintes respectées, valeurs réalistes) et définir les actions à proposer. Préparer la note de synthèse.</div>
       </div>
     </div>
     <div class="timeline-item">
-      <div class="timeline-week">TP 7-8</div>
+      <div class="timeline-week">Rendu</div>
       <div class="timeline-content">
-        <h4>Optimisation sous contraintes</h4>
-        <div class="timeline-details">Multiplicateurs de Lagrange, méthodes de pénalité, programmation quadratique.</div>
+        <h4>Note de synthèse</h4>
+        <div class="timeline-details">2 pages maximum : démarche, essais réalisés avec leur coût, résultats et actions envisagées, avec en annexes les fiches d'analyse et le registre des essais.</div>
       </div>
     </div>
   </div>
