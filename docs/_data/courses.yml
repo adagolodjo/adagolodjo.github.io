@@ -89,7 +89,7 @@
   description: "Numerical analysis and optimization methods for engineering problems"
   syllabus: "/teaching/courses/analyse-numerique/"
   level: "Graduate"
-  hours_tp: "16"
+  hours_tp: "8"
   evaluation: "Note de Classe, Note de rapport"
 
 - code: GR-715201

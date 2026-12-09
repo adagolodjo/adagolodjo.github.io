@@ -1,13 +1,24 @@
 # Publications list — synchronized with HAL Science
 # https://hal.science/search/index?q=Adagolodjo
 # Author: Yinoussa Adagolodjo
-# Last updated: November 2026 (titles checked against HAL / Crossref)
+# Last updated: December 2026 (titles checked against HAL / Crossref)
+
+- type: preprint
+  year: 2026
+  title: "Nonlinear Model Order Reduction for Soft Robots: A Kernel-based Approach"
+  authors: "Sizhe Tian, Etienne Ménager, Yinoussa Adagolodjo, Jérémie Dequidt, Justin Carpentier"
+  conference: "HAL preprint"
+  hal_id: "hal-05896365"
+  hal_url: "https://hal.science/hal-05896365v1"
+  pdf_url: "https://hal.science/hal-05896365/document"
+  abstract: "A nonlinear model order reduction framework for soft robots that learns a compact representation of deformation with kernel principal component analysis, giving a reduced basis that adapts to the robot's state while keeping the mechanical equations, actuation constraints and sparse force evaluation, with applications to forward simulation and inverse control."
+  keywords: ["Soft Robotics", "Model Order Reduction", "FEM", "Machine Learning"]
 
 - type: conference
   year: 2026
   title: "Compliance-Based Sensor Placement for Force Sensing on a Sensorized Prostate Phantom"
   authors: "Sizhe Tian, Yinoussa Adagolodjo, Jérémie Dequidt"
-  conference: "CRAS 2026 – Conference on New Technologies for Computer and Robot Assisted Surgery (accepted)"
+  conference: "CRAS 2026 – Conference on New Technologies for Computer and Robot Assisted Surgery"
   hal_id: "hal-05644036"
   project: "prostate-phantom"
   hal_url: "https://hal.science/hal-05644036v1"

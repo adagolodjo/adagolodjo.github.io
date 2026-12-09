@@ -14,7 +14,7 @@ track: maths
     <p class="subtitle">Méthodes numériques et d'optimisation pour l'ingénierie</p>
     <div class="hero-badges">
       <span class="hero-badge">{% include ph.html name="graduation-cap" %} Niveau Graduate</span>
-      <span class="hero-badge">{% include ph.html name="timer" %} 16h TP</span>
+      <span class="hero-badge">{% include ph.html name="timer" %} 8h TP</span>
       <span class="hero-badge">{% include ph.html name="target" %} Optimisation</span>
       <span class="hero-badge">{% include ph.html name="hash" %} Méthodes numériques</span>
     </div>
@@ -45,7 +45,7 @@ track: maths
 
   <div class="info-box">
     <h4>{% include ph.html name="chart-bar" %} Informations générales</h4>
-    <p><strong>Durée :</strong> 16h de travaux pratiques<br>
+    <p><strong>Durée :</strong> 8h de travaux pratiques<br>
     <strong>Volume de travail personnel estimé :</strong> 4-8 heures<br>
     <strong>Langue d'enseignement :</strong> Français<br>
     <strong>Évaluation :</strong> Note de Classe, Note de rapport</p>
